@@ -1,0 +1,40 @@
+
+.jumbotron {
+    padding-top: 6rem;
+    background-color: #cee1ff;
+}
+
+#projects {
+    background-color: #cee1ff;
+}
+
+section {
+    padding-top: 5rem;
+}
+
+.nav-link {
+    color: #fbfbfbcb;
+}
+.nav-link:hover {
+    color: white;
+}
+
+#navbarNav {
+    transition: 0.2s;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 768px) {
+    #about .container .row p {
+        font-size: 80%;
+    }
+
+    #projects .container .card {
+        width: 80%;
+        margin-left: 2.1rem;
+    }
+
+    #contact .container form label {
+        font-size: 90%;
+    }
+}
